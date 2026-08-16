@@ -77,3 +77,4 @@
 ```bash
 git clone https://github.com/artcasds/VORTEXC-SPAM
 cd VORTEXC-SPAM
+python vortexc.py

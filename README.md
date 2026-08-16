@@ -72,9 +72,10 @@
 
 ### 🚀 Step-by-Step
 
-#### 1. Clone Repository dan run
+#### 1. langkah instalasi 🛠️
 
 ```bash
 git clone https://github.com/artcasds/VORTEXC-SPAM
 cd VORTEXC-SPAM
+pip install -r requirements.txt
 python vortexc.py

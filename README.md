@@ -36,7 +36,7 @@
 
 ## 📌 TENTANG TOOLS
 
-**NEX-OTP** adalah tools otomatis untuk mengirim permintaan OTP (One-Time Password) via WhatsApp ke nomor target melalui berbagai platform Indonesia. Tools ini dibuat untuk:
+**NEX-OTP** adalah tools otomatis untuk spam otp (One-Time Password) via WhatsApp ke nomor target melalui berbagai platform Indonesia. Tools ini dibuat untuk:
 
 - ✅ Testing keamanan sistem autentikasi OTP
 - ✅ Simulasi serangan brute-force pada endpoint OTP
@@ -72,7 +72,7 @@
 
 ### 🚀 Step-by-Step
 
-#### 1. Clone Repository
+#### 1. Clone Repository dan run
 
 ```bash
 git clone https://github.com/artcasds/VORTEXC-SPAM

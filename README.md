@@ -75,5 +75,5 @@
 #### 1. Clone Repository
 
 ```bash
-git clone https://github.com/artcasds/OMG-NEXUS.git
+git clone https://github.com/artcasds/VORTEXC-SPAM
 cd OMG-NEXUS

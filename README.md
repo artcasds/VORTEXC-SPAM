@@ -11,7 +11,7 @@
 </h1>
 
 <p align="center">
-  <img src="menu.jpg" alt="Menu Screenshot" width="80%" style="border-radius: 12px; box-shadow: 0 4px 20px rgba(0,255,0,0.2);">
+  <img src="ss.jpg" alt="Menu Screenshot" width="80%" style="border-radius: 12px; box-shadow: 0 4px 20px rgba(0,255,0,0.2);">
 </p>
 
 <p align="center">

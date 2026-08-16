@@ -76,4 +76,4 @@
 
 ```bash
 git clone https://github.com/artcasds/VORTEXC-SPAM
-cd OMG-NEXUS
+cd VORTEXC-SPAM
